@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIGNE — Souscrire à l'abonnement</title>
+<meta name="description" content="Souscrire à LIGNE : 99 euros par mois, installation en 48 heures, sans engagement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/favicon.png">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo-trim.png" alt="LIGNE"></a>
+    <nav class="nav">
+      <a href="index.html#fonctionnement">Fonctionnement</a>
+      <a href="index.html#inclus">Ce qui est inclus</a>
+      <a href="index.html#tarif">Tarif</a>
+      <a href="index.html#questions">Questions</a>
+    </nav>
+    <a class="btn btn-navy" href="index.html">Retour</a>
+  </div>
+</header>
+
+<main>
+<section style="padding-top:70px">
+  <div class="wrap">
+    <div class="section-head" style="text-align:center;margin:0 auto 46px">
+      <p class="kicker">Souscription</p>
+      <h2>Une formule, 99 € par mois.</h2>
+      <p>Remplissez vos coordonnées. Nous revenons vers vous dans la journée avec le lien de paiement et la date d'installation.</p>
+    </div>
+
+    <div class="form">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;padding-bottom:20px;margin-bottom:24px;border-bottom:1px solid var(--line)">
+        <div>
+          <div style="font-family:Fraunces,serif;font-size:22px;color:var(--navy)">LIGNE — Formule unique</div>
+          <div style="font-size:14px;color:var(--muted);margin-top:4px">400 minutes d'appels incluses · sans engagement</div>
+        </div>
+        <div style="font-family:Fraunces,serif;font-size:30px;color:var(--navy)">99 €<span style="font-family:Inter,sans-serif;font-size:13px;color:var(--muted)">/mois</span></div>
+      </div>
+
+      <form id="abo">
+        <div class="field">
+          <label for="nom">Nom et prénom</label>
+          <input id="nom" name="nom" required autocomplete="name" placeholder="Jean Martin">
+        </div>
+        <div class="field">
+          <label for="metier">Métier</label>
+          <select id="metier" name="metier">
+            <option>Plombier</option>
+            <option>Électricien</option>
+            <option>Chauffagiste</option>
+            <option>Technicien / dépannage</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="tel">Téléphone</label>
+          <input id="tel" name="tel" type="tel" required autocomplete="tel" placeholder="06 12 34 56 78">
+        </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required autocomplete="email" placeholder="jean@exemple.fr">
+        </div>
+        <div class="field">
+          <label for="ville">Ville d'intervention</label>
+          <input id="ville" name="ville" placeholder="Lyon">
+        </div>
+        <button class="btn btn-gold" type="submit">Recevoir mon lien de paiement</button>
+        <p class="form-note">Le bouton ouvre votre messagerie avec la demande déjà rédigée. Réponse dans la journée.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="narrow">
+    <div class="grid" style="grid-template-columns:repeat(3,1fr)">
+      <div class="card"><h3 style="font-size:16px">1. Vous souscrivez</h3><p>Nous confirmons et envoyons le lien de paiement sécurisé.</p></div>
+      <div class="card"><h3 style="font-size:16px">2. On installe</h3><p>Numéro, agenda et renvoi configurés en 48 heures, avec un appel de test.</p></div>
+      <div class="card"><h3 style="font-size:16px">3. Vous travaillez</h3><p>Les appels manqués deviennent des rendez-vous dans votre agenda.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="assets/logo-trim.png" alt="LIGNE">
+      <div>Le standard téléphonique des artisans.</div>
+    </div>
+    <div>
+      <div><a href="index.html">Accueil</a></div>
+      <div style="margin-top:8px"><a href="mailto:leandre.basso7@gmail.com">leandre.basso7@gmail.com</a></div>
+      <div style="margin-top:8px">© 2026 LIGNE</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('abo').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var v = function (id) { return document.getElementById(id).value.trim(); };
+  var sujet = 'Souscription LIGNE — ' + (v('nom') || 'nouveau client');
+  var corps = [
+    'Bonjour,',
+    '',
+    'Je souhaite souscrire à la formule LIGNE à 99 € par mois.',
+    '',
+    'Nom : ' + v('nom'),
+    'Métier : ' + v('metier'),
+    'Téléphone : ' + v('tel'),
+    'E-mail : ' + v('email'),
+    'Ville : ' + v('ville'),
+    '',
+    'Merci de m\\'envoyer le lien de paiement et la date d\\'installation.',
+    '',
+    v('nom')
+  ].join('\n');
+  window.location.href = 'mailto:leandre.basso7@gmail.com?subject=' + encodeURIComponent(sujet) + '&body=' + encodeURIComponent(corps);
+});
+</script>
+</body>
+</html>
