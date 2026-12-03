@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LIGNE — Souscrire à l'abonnement</title>
-<meta name="description" content="Souscrire à LIGNE : 99 euros par mois, installation en 48 heures, sans engagement.">
+<title>LIGNE — Souscrire</title>
+<meta name="description" content="Souscrire à LIGNE : 99 € ou 140 € par mois, installation en 48 heures, sans engagement.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
     <nav class="nav">
       <a href="index.html#fonctionnement">Fonctionnement</a>
       <a href="index.html#inclus">Ce qui est inclus</a>
-      <a href="index.html#tarif">Tarif</a>
+      <a href="index.html#tarifs">Tarifs</a>
       <a href="index.html#questions">Questions</a>
     </nav>
     <a class="btn btn-navy" href="index.html">Retour</a>
@@ -27,31 +27,38 @@
 </header>
 
 <main>
-<section style="padding-top:70px">
+<section style="padding:72px 0 40px">
   <div class="wrap">
-    <div class="section-head" style="text-align:center;margin:0 auto 46px">
+    <div class="head">
       <p class="kicker">Souscription</p>
-      <h2>Une formule, 99 € par mois.</h2>
-      <p>Remplissez vos coordonnées. Nous revenons vers vous dans la journée avec le lien de paiement et la date d'installation.</p>
+      <h2>Choisissez votre formule.</h2>
+      <p>Laissez vos coordonnées : nous revenons vers vous dans la journée avec le lien de paiement et la date d'installation.</p>
     </div>
 
     <div class="form">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;padding-bottom:20px;margin-bottom:24px;border-bottom:1px solid var(--line)">
-        <div>
-          <div style="font-family:Fraunces,serif;font-size:22px;color:var(--navy)">LIGNE — Formule unique</div>
-          <div style="font-size:14px;color:var(--muted);margin-top:4px">400 minutes d'appels incluses · sans engagement</div>
-        </div>
-        <div style="font-family:Fraunces,serif;font-size:30px;color:var(--navy)">99 €<span style="font-family:Inter,sans-serif;font-size:13px;color:var(--muted)">/mois</span></div>
+      <div class="choices" id="choices">
+        <label class="choice active" data-offer="Essentiel — 99 € par mois">
+          <input type="radio" name="offre" value="essentiel" checked>
+          <div class="n">Essentiel</div>
+          <div class="p">99 €</div>
+          <div class="d">400 minutes · un agenda</div>
+        </label>
+        <label class="choice" data-offer="Pro — 140 € par mois">
+          <input type="radio" name="offre" value="pro">
+          <div class="n">Pro</div>
+          <div class="p">140 €</div>
+          <div class="d">800 minutes · jusqu'à trois agendas</div>
+        </label>
       </div>
 
       <form id="abo">
         <div class="field">
           <label for="nom">Nom et prénom</label>
-          <input id="nom" name="nom" required autocomplete="name" placeholder="Jean Martin">
+          <input id="nom" required autocomplete="name" placeholder="Jean Martin">
         </div>
         <div class="field">
           <label for="metier">Métier</label>
-          <select id="metier" name="metier">
+          <select id="metier">
             <option>Plombier</option>
             <option>Électricien</option>
             <option>Chauffagiste</option>
@@ -61,15 +68,15 @@
         </div>
         <div class="field">
           <label for="tel">Téléphone</label>
-          <input id="tel" name="tel" type="tel" required autocomplete="tel" placeholder="06 12 34 56 78">
+          <input id="tel" type="tel" required autocomplete="tel" placeholder="06 12 34 56 78">
         </div>
         <div class="field">
           <label for="email">E-mail</label>
-          <input id="email" name="email" type="email" required autocomplete="email" placeholder="jean@exemple.fr">
+          <input id="email" type="email" required autocomplete="email" placeholder="jean@exemple.fr">
         </div>
         <div class="field">
           <label for="ville">Ville d'intervention</label>
-          <input id="ville" name="ville" placeholder="Lyon">
+          <input id="ville" placeholder="Lyon">
         </div>
         <button class="btn btn-gold" type="submit">Recevoir mon lien de paiement</button>
         <p class="form-note">Le bouton ouvre votre messagerie avec la demande déjà rédigée. Réponse dans la journée.</p>
@@ -81,9 +88,9 @@
 <section style="padding-top:0">
   <div class="narrow">
     <div class="grid" style="grid-template-columns:repeat(3,1fr)">
-      <div class="card"><h3 style="font-size:16px">1. Vous souscrivez</h3><p>Nous confirmons et envoyons le lien de paiement sécurisé.</p></div>
-      <div class="card"><h3 style="font-size:16px">2. On installe</h3><p>Numéro, agenda et renvoi configurés en 48 heures, avec un appel de test.</p></div>
-      <div class="card"><h3 style="font-size:16px">3. Vous travaillez</h3><p>Les appels manqués deviennent des rendez-vous dans votre agenda.</p></div>
+      <div class="card"><h3 style="font-size:15.5px">1. Vous souscrivez</h3><p>Nous confirmons et envoyons le lien de paiement sécurisé.</p></div>
+      <div class="card"><h3 style="font-size:15.5px">2. On installe</h3><p>Numéro, agenda et renvoi configurés en 48 heures, avec un appel de test.</p></div>
+      <div class="card"><h3 style="font-size:15.5px">3. Vous travaillez</h3><p>Les appels manqués deviennent des rendez-vous dans votre agenda.</p></div>
     </div>
   </div>
 </section>
@@ -104,27 +111,49 @@
 </footer>
 
 <script>
-document.getElementById('abo').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var v = function (id) { return document.getElementById(id).value.trim(); };
-  var sujet = 'Souscription LIGNE — ' + (v('nom') || 'nouveau client');
-  var corps = [
-    'Bonjour,',
-    '',
-    'Je souhaite souscrire à la formule LIGNE à 99 € par mois.',
-    '',
-    'Nom : ' + v('nom'),
-    'Métier : ' + v('metier'),
-    'Téléphone : ' + v('tel'),
-    'E-mail : ' + v('email'),
-    'Ville : ' + v('ville'),
-    '',
-    'Merci de m\\'envoyer le lien de paiement et la date d\\'installation.',
-    '',
-    v('nom')
-  ].join('\n');
-  window.location.href = 'mailto:leandre.basso7@gmail.com?subject=' + encodeURIComponent(sujet) + '&body=' + encodeURIComponent(corps);
-});
+(function () {
+  var choices = Array.prototype.slice.call(document.querySelectorAll('.choice'));
+  function current() {
+    var checked = document.querySelector('input[name="offre"]:checked');
+    return checked ? checked.closest('.choice').dataset.offer : 'Essentiel — 99 € par mois';
+  }
+  choices.forEach(function (c) {
+    c.addEventListener('click', function () {
+      choices.forEach(function (x) { x.classList.remove('active'); });
+      c.classList.add('active');
+      c.querySelector('input').checked = true;
+    });
+  });
+
+  document.getElementById('abo').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = function (id) { return document.getElementById(id).value.trim(); };
+    var offre = current();
+    var sujet = 'Souscription LIGNE — ' + offre + ' — ' + (v('nom') || 'nouveau client');
+    var corps = [
+      'Bonjour,',
+      '',
+      'Je souhaite souscrire à la formule ' + offre + '.',
+      '',
+      'Nom : ' + v('nom'),
+      'Métier : ' + v('metier'),
+      'Téléphone : ' + v('tel'),
+      'E-mail : ' + v('email'),
+      'Ville : ' + v('ville'),
+      '',
+      'Merci de m’envoyer le lien de paiement et la date d’installation.',
+      '',
+      v('nom')
+    ].join('\n');
+    window.location.href = 'mailto:leandre.basso7@gmail.com?subject=' + encodeURIComponent(sujet) + '&body=' + encodeURIComponent(corps);
+  });
+
+  var q = new URLSearchParams(window.location.search).get('offre');
+  if (q === 'pro') {
+    var el = document.querySelector('.choice[data-offer^="Pro"]');
+    if (el) el.click();
+  }
+})();
 </script>
 </body>
 </html>
