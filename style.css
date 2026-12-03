@@ -35,9 +35,9 @@ img{max-width:100%;display:block}
   backdrop-filter:blur(10px);
   border-bottom:1px solid var(--line);
 }
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:86px}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
-.brand img{height:42px;width:auto;border-radius:10px;box-shadow:0 4px 14px rgba(4,51,94,.18)}
+.brand img{height:54px;width:auto;border-radius:12px;box-shadow:0 6px 18px rgba(4,51,94,.2)}
 .nav{display:flex;align-items:center;gap:28px}
 .nav a{font-size:14.5px;color:var(--navy);text-decoration:none;opacity:.82}
 .nav a:hover{opacity:1}
