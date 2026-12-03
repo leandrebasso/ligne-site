@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LIGNE — Souscrire</title>
-<meta name="description" content="Souscrire à LIGNE : 99 € ou 140 € par mois, installation en 48 heures, sans engagement.">
+<title>Ouvrir ma ligne — LIGNE</title>
+<meta name="description" content="Choisissez votre offre LIGNE, laissez vos coordonnées, on vous rappelle pour écrire le script et mettre la ligne en service en 48 h.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -14,146 +14,124 @@
 <body>
 
 <header class="top">
-  <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/logo.png" alt="LIGNE"></a>
-    <nav class="nav">
-      <a href="index.html#fonctionnement">Fonctionnement</a>
-      <a href="index.html#inclus">Ce qui est inclus</a>
-      <a href="index.html#tarifs">Tarifs</a>
-      <a href="index.html#questions">Questions</a>
-    </nav>
-    <a class="btn btn-navy" href="index.html">Retour</a>
-  </div>
+  <a class="logo" href="index.html"><img src="assets/logo.png" alt="LIGNE"></a>
+  <nav>
+    <a href="index.html#comment">Comment ça marche</a>
+    <a href="index.html#tarifs">Tarifs</a>
+    <a href="index.html#faq">Questions</a>
+  </nav>
+  <a class="btn small ghost" href="index.html">Retour</a>
 </header>
 
 <main>
-<section style="padding:72px 0 40px">
-  <div class="wrap">
-    <div class="head">
-      <p class="kicker">Souscription</p>
-      <h2>Choisissez votre formule.</h2>
-      <p>Laissez vos coordonnées : nous revenons vers vous dans la journée avec le lien de paiement et la date d'installation.</p>
+  <section class="split" style="grid-template-columns:1fr;text-align:center;padding-bottom:10px">
+    <div>
+      <p class="label">Mise en service</p>
+      <h2 style="max-width:640px;margin:0 auto">Ouvrez votre ligne.</h2>
+      <p class="lead" style="margin:20px auto 0;text-align:center">Choisissez la formule, laissez vos coordonnées. On vous rappelle sous 24 h ouvrées pour écrire le script avec vous, puis la ligne répond en 48 h.</p>
     </div>
+  </section>
 
-    <div class="form">
-      <div class="choices" id="choices">
-        <label class="choice active" data-offer="Essentiel — 99 € par mois">
-          <input type="radio" name="offre" value="essentiel" checked>
-          <div class="n">Essentiel</div>
-          <div class="p">99 €</div>
-          <div class="d">400 minutes · un agenda</div>
+  <section class="formwrap">
+    <form class="formcard" id="form" action="mailto:leandre.basso7@gmail.com" method="post" enctype="text/plain">
+
+      <div class="choices">
+        <label class="choice active" data-offre="essentiel">
+          <input type="radio" name="offre" value="Essentiel 99 €" checked>
+          <span class="n">Essentiel</span>
+          <span class="p">99 €</span>
+          <span class="d">400 min · 1 agenda</span>
         </label>
-        <label class="choice" data-offer="Pro — 140 € par mois">
-          <input type="radio" name="offre" value="pro">
-          <div class="n">Pro</div>
-          <div class="p">140 €</div>
-          <div class="d">800 minutes · jusqu'à trois agendas</div>
+        <label class="choice" data-offre="pro">
+          <input type="radio" name="offre" value="Pro 140 €">
+          <span class="n">Pro</span>
+          <span class="p">140 €</span>
+          <span class="d">800 min · jusqu'à 3 agendas</span>
         </label>
       </div>
 
-      <form id="abo">
-        <div class="field">
-          <label for="nom">Nom et prénom</label>
-          <input id="nom" required autocomplete="name" placeholder="Jean Martin">
-        </div>
-        <div class="field">
-          <label for="metier">Métier</label>
-          <select id="metier">
-            <option>Plombier</option>
-            <option>Électricien</option>
-            <option>Chauffagiste</option>
-            <option>Technicien / dépannage</option>
-            <option>Autre</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="tel">Téléphone</label>
-          <input id="tel" type="tel" required autocomplete="tel" placeholder="06 12 34 56 78">
-        </div>
-        <div class="field">
-          <label for="email">E-mail</label>
-          <input id="email" type="email" required autocomplete="email" placeholder="jean@exemple.fr">
-        </div>
-        <div class="field">
-          <label for="ville">Ville d'intervention</label>
-          <input id="ville" placeholder="Lyon">
-        </div>
-        <button class="btn btn-gold" type="submit">Recevoir mon lien de paiement</button>
-        <p class="form-note">Le bouton ouvre votre messagerie avec la demande déjà rédigée. Réponse dans la journée.</p>
-      </form>
-    </div>
-  </div>
-</section>
+      <div class="field">
+        <label for="nom">Nom et entreprise</label>
+        <input id="nom" name="nom" type="text" placeholder="Atelier Martin — Julien Martin" required>
+      </div>
 
-<section style="padding-top:0">
-  <div class="narrow">
-    <div class="grid" style="grid-template-columns:repeat(3,1fr)">
-      <div class="card"><h3 style="font-size:15.5px">1. Vous souscrivez</h3><p>Nous confirmons et envoyons le lien de paiement sécurisé.</p></div>
-      <div class="card"><h3 style="font-size:15.5px">2. On installe</h3><p>Numéro, agenda et renvoi configurés en 48 heures, avec un appel de test.</p></div>
-      <div class="card"><h3 style="font-size:15.5px">3. Vous travaillez</h3><p>Les appels manqués deviennent des rendez-vous dans votre agenda.</p></div>
-    </div>
-  </div>
-</section>
+      <div class="field">
+        <label for="metier">Métier</label>
+        <select id="metier" name="metier">
+          <option>Plomberie</option>
+          <option>Électricité</option>
+          <option>Chauffage</option>
+          <option>Serrurerie</option>
+          <option>Toiture</option>
+          <option>Maintenance</option>
+          <option>Autre</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="tel">Téléphone</label>
+        <input id="tel" name="tel" type="tel" placeholder="06 12 34 56 78" required>
+      </div>
+
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" placeholder="julien@atelier-martin.fr" required>
+      </div>
+
+      <div class="field">
+        <label for="ville">Ville</label>
+        <input id="ville" name="ville" type="text" placeholder="Lyon" required>
+      </div>
+
+      <button class="btn" type="submit">Envoyer ma demande</button>
+      <p class="formnote">Sans engagement. Vous gardez votre numéro : on ajoute seulement un renvoi après 3 sonneries.</p>
+    </form>
+  </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <div>
-      <img src="assets/logo.png" alt="LIGNE">
-      <div>Le standard téléphonique des artisans.</div>
-    </div>
-    <div>
-      <div><a href="index.html">Accueil</a></div>
-      <div style="margin-top:8px"><a href="mailto:leandre.basso7@gmail.com">leandre.basso7@gmail.com</a></div>
-      <div style="margin-top:8px">© 2026 LIGNE</div>
-    </div>
+  <div class="foot-top">
+    <img src="assets/logo.png" alt="LIGNE">
+    <p>L'agent vocal des artisans. De 99 à 140 € par mois, sans engagement.</p>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 LIGNE</span>
+    <span>leandre.basso7@gmail.com</span>
   </div>
 </footer>
 
 <script>
-(function () {
-  var choices = Array.prototype.slice.call(document.querySelectorAll('.choice'));
-  function current() {
-    var checked = document.querySelector('input[name="offre"]:checked');
-    return checked ? checked.closest('.choice').dataset.offer : 'Essentiel — 99 € par mois';
+  const choices = document.querySelectorAll('.choice');
+  choices.forEach(c => c.addEventListener('click', () => {
+    choices.forEach(x => x.classList.remove('active'));
+    c.classList.add('active');
+  }));
+  const q = new URLSearchParams(location.search).get('offre');
+  if (q) {
+    const t = [...choices].find(c => c.dataset.offre === q.toLowerCase());
+    if (t) { t.querySelector('input').checked = true; t.click(); }
   }
-  choices.forEach(function (c) {
-    c.addEventListener('click', function () {
-      choices.forEach(function (x) { x.classList.remove('active'); });
-      c.classList.add('active');
-      c.querySelector('input').checked = true;
-    });
-  });
-
-  document.getElementById('abo').addEventListener('submit', function (e) {
+  document.getElementById('form').addEventListener('submit', function (e) {
     e.preventDefault();
-    var v = function (id) { return document.getElementById(id).value.trim(); };
-    var offre = current();
-    var sujet = 'Souscription LIGNE — ' + offre + ' — ' + (v('nom') || 'nouveau client');
-    var corps = [
-      'Bonjour,',
+    const f = new FormData(this);
+    const offre = f.get('offre');
+    const body = [
+      'Offre souhaitée : ' + offre,
+      'Nom et entreprise : ' + f.get('nom'),
+      'Métier : ' + f.get('metier'),
+      'Téléphone : ' + f.get('tel'),
+      'E-mail : ' + f.get('email'),
+      'Ville : ' + f.get('ville'),
       '',
-      'Je souhaite souscrire à la formule ' + offre + '.',
-      '',
-      'Nom : ' + v('nom'),
-      'Métier : ' + v('metier'),
-      'Téléphone : ' + v('tel'),
-      'E-mail : ' + v('email'),
-      'Ville : ' + v('ville'),
-      '',
-      'Merci de m’envoyer le lien de paiement et la date d’installation.',
-      '',
-      v('nom')
-    ].join('\n');
-    window.location.href = 'mailto:leandre.basso7@gmail.com?subject=' + encodeURIComponent(sujet) + '&body=' + encodeURIComponent(corps);
+      'Demande envoyée depuis la page abonnement de LIGNE.'
+    ].join('\r\n');
+    location.href = 'mailto:leandre.basso7@gmail.com'
+      + '?subject=' + encodeURIComponent('LIGNE — ouverture de ligne (' + offre + ')')
+      + '&body=' + encodeURIComponent(body);
   });
-
-  var q = new URLSearchParams(window.location.search).get('offre');
-  if (q === 'pro') {
-    var el = document.querySelector('.choice[data-offer^="Pro"]');
-    if (el) el.click();
-  }
-})();
+  document.querySelectorAll('.choice input').forEach(i => i.addEventListener('change', () => {
+    document.querySelectorAll('.choice').forEach(x => x.classList.toggle('active', x.querySelector('input').checked));
+  }));
 </script>
 </body>
 </html>
